@@ -6,5 +6,5 @@ Download EchoBoundLauncher.exe from the [latest release](https://github.com/Echo
 
 ## Android
 
-Download [EchoBound.apk](https://github.com/EchoBound/echo-bound-releases/releases/download/android-9-96e40be/EchoBound.apk) (android-9-96e40be) on your phone and open it.
+Download [EchoBound.apk](https://github.com/EchoBound/echo-bound-releases/releases/download/android-10-950057c/EchoBound.apk) (android-10-950057c) on your phone and open it.
 Every Android build is listed under [releases](https://github.com/EchoBound/echo-bound-releases/releases), tagged `android-`.
